@@ -1,0 +1,6 @@
+{
+  "name": "Aura 16D Music Player",
+  "description": "Spatial 16D audio music player with real-time Web Audio HRTF panning, reverb chambers, and a 5-band equalizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
